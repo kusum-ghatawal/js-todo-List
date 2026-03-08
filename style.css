@@ -1,0 +1,17 @@
+li {
+  font-size: 23px;
+}
+
+button {
+  border-radius: 5px;
+  align-content: center;
+  font-size: 15px;
+}
+
+li {
+    cursor: pointer;
+}
+
+.complete {
+  text-decoration: line-through;
+}
